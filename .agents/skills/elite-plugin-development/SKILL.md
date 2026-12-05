@@ -17,3 +17,4 @@ description: 在用户明确要求开发、调试、测试或打包 ELITE 插件
 - `references/` 用于保存 SDK 文档索引、接口约定和调试说明。
 - `scripts/` 用于保存可重复执行的构建、校验或打包脚本。
 - `assets/` 用于保存插件模板和交付所需的资源。
+- 本技能随附完整 SDK 和中文资料，按 [资料索引](references/sources.md) 查阅；构建和验证见 [构建与验证](references/build.md)。

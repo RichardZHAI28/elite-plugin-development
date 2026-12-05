@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<project name="maven-antrun-" default="main"  >
+<target name="main">
+  <taskdef resource="net/sf/antcontrib/antlib.xml" classpathref="maven.dependency.classpath"/>
+  <if>
+    <available file="target/myCircleMove-1.2.16.0.jar"/>
+    <then>
+      <copy file="target/myCircleMove-1.2.16.0.jar" tofile="target/myCircleMove-1.2.16.0.elico"/>
+    </then>
+  </if>
+</target>
+</project>

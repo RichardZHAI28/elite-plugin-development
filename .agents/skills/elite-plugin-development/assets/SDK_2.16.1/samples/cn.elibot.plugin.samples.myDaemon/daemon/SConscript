@@ -1,0 +1,27 @@
+Import('env')
+env = env.Clone()
+
+HW_SOURCE = Split('''src/main.cpp
+                    src/xmlrpcserver.cpp
+                    src/webServer.cpp
+                    src/Data.cpp
+                    src/MyXmlRpcServerMethods.cpp
+                    ''')
+
+HW_CPPPATH = Split('''.
+                       ''')
+
+HW_LIBS = Split('''
+                   pthread
+                   ''')
+
+HW_CPPPATH.append(env['CPPPATH'])
+HW_LIBS.append(env['LIBS'])
+
+
+###############################################################################
+print("Building HelloWorld")
+env.Program(target='HelloWorld',
+            source=HW_SOURCE,
+            CPPPATH=HW_CPPPATH,
+            LIBS=HW_LIBS)

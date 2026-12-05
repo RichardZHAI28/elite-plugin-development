@@ -1,0 +1,11 @@
+cn/elibot/plugin/samples/circle/resource/ResourceSupport.class
+cn/elibot/plugin/samples/circle/MyCircleTaskNodeServiceImpl.class
+cn/elibot/plugin/samples/circle/MyCircleTaskNodeView.class
+cn/elibot/plugin/samples/circle/resource/ImageHelper.class
+cn/elibot/plugin/samples/circle/MyCircleTaskNodeContribution.class
+cn/elibot/plugin/samples/circle/MyCircleTaskNodeView$2.class
+cn/elibot/plugin/samples/circle/GridBagLayoutUtilities.class
+cn/elibot/plugin/samples/circle/Activator.class
+cn/elibot/plugin/samples/circle/MyCircleTaskNodeView$1$1.class
+cn/elibot/plugin/samples/circle/MyCircleTaskNodeView$1.class
+cn/elibot/plugin/samples/circle/Circle.class
