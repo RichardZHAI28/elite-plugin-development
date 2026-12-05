@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<?xml-stylesheet href="GSDML-Stylesheet-HTML-V2.31.xsl" type="text/xsl"?>
+<ISO15745Profile xmlns="http://www.profibus.com/GSDML/2003/11/DeviceProfile"
+   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.profibus.com/GSDML/2003/11/DeviceProfile ..\xsd\GSDML-DeviceProfile-V2.31.xsd">
+   <ProfileHeader>
+      <ProfileIdentification>PROFINET Device Profile</ProfileIdentification>
+      <ProfileRevision>1.00</ProfileRevision>
+      <ProfileName>Device Profile for PROFINET Devices</ProfileName>
+      <ProfileSource>PROFIBUS Nutzerorganisation e. V. (PNO)</ProfileSource>
+      <ProfileClassID>Device</ProfileClassID>
+      <ISO15745Reference>
+         <ISO15745Part>4</ISO15745Part>
+         <ISO15745Edition>1</ISO15745Edition>
+         <ProfileTechnology>GSDML</ProfileTechnology>
+      </ISO15745Reference>
+   </ProfileHeader>
+   <ProfileBody>
+      <DeviceIdentity VendorID="0xFFFF" DeviceID="0xEEEE">
+         <InfoText TextId="DEVICE_INFO"/>
+         <VendorName Value="ELITE"/>
+      </DeviceIdentity>
+      <DeviceFunction>
+         <Family MainFamily="I/O" ProductFamily="ELITE CS"/>
+      </DeviceFunction>
+
+      <ApplicationProcess>
+         <DeviceAccessPointList>
+            <DeviceAccessPointItem ID="IDD_1" PNIO_Version="V2.31" PhysicalSlots="0..10" ModuleIdentNumber="0x00000001" MinDeviceInterval="256" DNS_CompatibleName="elite-dev" FixedInSlots="0" ObjectUUID_LocalIndex="1" DeviceAccessSupported="false" MultipleWriteSupported="true" CheckDeviceID_Allowed="true" NameOfStationNotTransferable="false" LLDP_NoD_Supported="true" ResetToFactoryModes="1..2">
+               <ModuleInfo>
+                  <Name TextId="MOUDLE_NAME"/>
+                  <InfoText TextId="MOUDLE_INFO"/>
+                  <VendorName Value="ELITE"/>
+                  <OrderNumber Value="ELITE 2014"/>
+                  <HardwareRelease Value="A1.0"/>
+                  <SoftwareRelease Value="V0.1.0"/>
+               </ModuleInfo>
+               <CertificationInfo ConformanceClass="A" ApplicationClass="" NetloadClass="I"/>
+               <IOConfigData MaxInputLength="1440" MaxOutputLength="1440"/>
+               <UseableModules>
+                  <ModuleItemRef ModuleItemTarget = "ID_Mod_10" AllowedInSlots="1"/>
+                  <ModuleItemRef ModuleItemTarget = "ID_Mod_11" AllowedInSlots="2"/>
+                  <ModuleItemRef ModuleItemTarget = "ID_Mod_12" AllowedInSlots="3"/>
+                  <ModuleItemRef ModuleItemTarget = "ID_Mod_13" AllowedInSlots="4"/>
+                  <ModuleItemRef ModuleItemTarget = "ID_Mod_14" AllowedInSlots="5"/>
+                  <ModuleItemRef ModuleItemTarget = "ID_Mod_15" AllowedInSlots="6"/>
+                  <ModuleItemRef ModuleItemTarget = "ID_Mod_16" AllowedInSlots="7"/>
+                  <ModuleItemRef ModuleItemTarget = "ID_Mod_17" AllowedInSlots="8"/>
+                  <ModuleItemRef ModuleItemTarget = "ID_Mod_18" AllowedInSlots="9"/>
+                  <ModuleItemRef ModuleItemTarget = "ID_Mod_19" AllowedInSlots="10"/>
+               </UseableModules>
+               <VirtualSubmoduleList>
+                  <VirtualSubmoduleItem ID="IDS_1" SubmoduleIdentNumber="0x00000001" Writeable_IM_Records="1 2 3">
+                     <IOData/>
+                     <ModuleInfo>
+                        <Name TextId="MOUDLE_NAME"/>
+                        <InfoText TextId="MOUDLE_INFO"/>
+                     </ModuleInfo>
+                  </VirtualSubmoduleItem>
+               </VirtualSubmoduleList>
+               <SystemDefinedSubmoduleList>
+                  <InterfaceSubmoduleItem ID="IDS_I" SubmoduleIdentNumber="0x00008000" SubslotNumber="32768" TextId="IDT_NAME" SupportedRT_Classes="RT_CLASS_1" SupportedProtocols="SNMP;LLDP" NetworkComponentDiagnosisSupported="false" PTP_BoundarySupported="true" DCP_BoundarySupported="true" SupportedMibs="">
+                     <ApplicationRelations StartupMode="Advanced;Legacy">
+                        <TimingProperties SendClock="32" ReductionRatio="1 2 4 8 16 32 64 128 256 512"/>
+                     </ApplicationRelations>
+                  </InterfaceSubmoduleItem>
+                  <PortSubmoduleItem ID="IDS_P1" SubmoduleIdentNumber="0x00008001" SubslotNumber="32769" TextId="IDT_NAME_PS1" MaxPortRxDelay="378" MaxPortTxDelay="1212">
+                  </PortSubmoduleItem>
+               </SystemDefinedSubmoduleList>
+               <Graphics>
+                  <GraphicItemRef Type="DeviceSymbol" GraphicItemTarget="Elite_CS_Slave_Image" />
+               </Graphics>
+            </DeviceAccessPointItem>
+         </DeviceAccessPointList>
+         <ModuleList>
+            <ModuleItem ID="ID_Mod_10" ModuleIdentNumber="0x00000030">
+               <ModuleInfo>
+                  <Name TextId="Module_ELITE_I_State"/>
+                  <InfoText TextId="Module_Info_I_State"/>
+                  <HardwareRelease Value="1.0"/>
+                  <SoftwareRelease Value="1.0"/>
+               </ModuleInfo>
+               <VirtualSubmoduleList>
+                  <VirtualSubmoduleItem ID="10" SubmoduleIdentNumber="0x0130" >
+                     <IOData>
+                        <Input Consistency="All items consistency">
+                           <DataItem DataType="OctetString" TextId="Module_Item_I_State" Length="32" UseAsBits="true"/>
+                        </Input>
+                     </IOData>
+                     <ModuleInfo>
+                        <Name TextId="Module_ELITE_I_State"/>
+                        <InfoText TextId="Module_Info_I_State"/>
+                     </ModuleInfo>
+                  </VirtualSubmoduleItem>
+               </VirtualSubmoduleList>
+            </ModuleItem>
+
+            <ModuleItem ID="ID_Mod_11" ModuleIdentNumber="0x00000031">
+               <ModuleInfo>
+                  <Name TextId="Module_ELITE_I_IO"/>
+                  <InfoText TextId="Module_Info_I_IO"/>
+                  <HardwareRelease Value="1.0"/>
+                  <SoftwareRelease Value="1.0"/>
+               </ModuleInfo>
+               <VirtualSubmoduleList>
+                  <VirtualSubmoduleItem ID="11" SubmoduleIdentNumber="0x0131" >
+                     <IOData>
+                        <Input Consistency="All items consistency">
+                           <DataItem DataType="OctetString" TextId="Module_Item_I_IO" Length="68" UseAsBits="true"/>
+                        </Input>
+                     </IOData>
+                     <ModuleInfo>
+                        <Name TextId="Module_ELITE_I_IO"/>
+                        <InfoText TextId="Module_Info_I_IO"/>
+                     </ModuleInfo>
+                  </VirtualSubmoduleItem>
+               </VirtualSubmoduleList>
+            </ModuleItem>
+
+            <ModuleItem ID="ID_Mod_12" ModuleIdentNumber="0x00000032">
+               <ModuleInfo>
+                  <Name TextId="Module_ELITE_I_Joints"/>
+                  <InfoText TextId="Module_Info_I_Joints"/>
+                  <HardwareRelease Value="1.0"/>
+                  <SoftwareRelease Value="1.0"/>
+               </ModuleInfo>
+               <VirtualSubmoduleList>
+                  <VirtualSubmoduleItem ID="12" SubmoduleIdentNumber="0x0132" >
+                     <IOData>
+                        <Input Consistency="All items consistency">
+                           <DataItem DataType="OctetString" TextId="Module_Item_I_Joints" Length="104" UseAsBits="true"/>
+                        </Input>
+                     </IOData>
+                     <ModuleInfo>
+                        <Name TextId="Module_ELITE_I_Joints"/>
+                        <InfoText TextId="Module_Info_I_Joints"/>
+                     </ModuleInfo>
+                  </VirtualSubmoduleItem>
+               </VirtualSubmoduleList>
+            </ModuleItem>
+
+            <ModuleItem ID="ID_Mod_13" ModuleIdentNumber="0x00000033" >
+               <ModuleInfo>
+                  <Name TextId="Module_ELITE_I_TCP"/>
+                  <InfoText TextId="Module_Info_I_TCP"/>
+                  <HardwareRelease Value="1.0"/>
+                  <SoftwareRelease Value="1.0"/>
+               </ModuleInfo>
+               <VirtualSubmoduleList>
+                  <VirtualSubmoduleItem ID="13" SubmoduleIdentNumber="0x0133" >
+                     <IOData>
+                        <Input Consistency="All items consistency">
+                           <DataItem DataType="OctetString" TextId="Module_Item_I_TCP" Length="76" UseAsBits="true"/>
+                        </Input>
+                     </IOData>
+                     <ModuleInfo>
+                        <Name TextId="Module_ELITE_I_TCP"/>
+                        <InfoText TextId="Module_Info_I_TCP"/>
+                     </ModuleInfo>
+                  </VirtualSubmoduleItem>
+               </VirtualSubmoduleList>
+            </ModuleItem>
+
+            <ModuleItem ID="ID_Mod_14" ModuleIdentNumber="0x00000034">
+               <ModuleInfo>
+                  <Name TextId="Module_ELITE_I_BIT_REG"/>
+                  <InfoText TextId="Module_Info_I_BIT_REG"/>
+                  <HardwareRelease Value="1.0"/>
+                  <SoftwareRelease Value="1.0"/>
+               </ModuleInfo>
+               <VirtualSubmoduleList>
+                  <VirtualSubmoduleItem ID="14" SubmoduleIdentNumber="0x0134" >
+                     <IOData>
+                        <Input Consistency="All items consistency">
+                           <DataItem DataType="OctetString" TextId="Module_Item_I_BIT_REG" Length="8" UseAsBits="true"/>
+                        </Input>
+                     </IOData>
+                     <ModuleInfo>
+                        <Name TextId="Module_ELITE_I_BIT_REG"/>
+                        <InfoText TextId="Module_Info_I_BIT_REG"/>
+                     </ModuleInfo>
+                  </VirtualSubmoduleItem>
+               </VirtualSubmoduleList>
+            </ModuleItem>
+
+            <ModuleItem ID="ID_Mod_15" ModuleIdentNumber="0x00000035">
+               <ModuleInfo>
+                  <Name TextId="Module_ELITE_I_INT_REG"/>
+                  <InfoText TextId="Module_Info_I_INT_REG"/>
+                  <HardwareRelease Value="1.0"/>
+                  <SoftwareRelease Value="1.0"/>
+               </ModuleInfo>
+               <VirtualSubmoduleList>
+                  <VirtualSubmoduleItem ID="15" SubmoduleIdentNumber="0x0135" >
+                     <IOData>
+                        <Input Consistency="All items consistency">
+                           <DataItem DataType="OctetString" TextId="Module_Item_I_INT_REG" Length="96" UseAsBits="true"/>
+                        </Input>
+                     </IOData>
+                     <ModuleInfo>
+                        <Name TextId="Module_ELITE_I_INT_REG"/>
+                        <InfoText TextId="Module_Info_I_INT_REG"/>
+                     </ModuleInfo>
+                  </VirtualSubmoduleItem>
+               </VirtualSubmoduleList>
+            </ModuleItem>
+
+            <ModuleItem ID="ID_Mod_16" ModuleIdentNumber="0x00000036">
+               <ModuleInfo>
+                  <Name TextId="Module_ELITE_I_FLOAT_REG"/>
+                  <InfoText TextId="Module_Info_I_FLOAT_REG"/>
+                  <HardwareRelease Value="1.0"/>
+                  <SoftwareRelease Value="1.0"/>
+               </ModuleInfo>
+               <VirtualSubmoduleList>
+                  <VirtualSubmoduleItem ID="16" SubmoduleIdentNumber="0x0136" >
+                     <IOData>
+                        <Input Consistency="All items consistency">
+                           <DataItem DataType="OctetString" TextId="Module_Item_I_FLOAT_REG" Length="96" UseAsBits="true"/>
+                        </Input>
+                     </IOData>
+                     <ModuleInfo>
+                        <Name TextId="Module_ELITE_I_FLOAT_REG"/>
+                        <InfoText TextId="Module_Info_I_FLOAT_REG"/>
+                     </ModuleInfo>
+                  </VirtualSubmoduleItem>
+               </VirtualSubmoduleList>
+            </ModuleItem>
+
+            <ModuleItem ID="ID_Mod_17" ModuleIdentNumber="0x00000037">
+               <ModuleInfo>
+                  <Name TextId="Module_ELITE_O_IO"/>
+                  <InfoText TextId="Module_Info_O_IO"/>
+                  <HardwareRelease Value="1.0"/>
+                  <SoftwareRelease Value="1.0"/>
+               </ModuleInfo>
+               <VirtualSubmoduleList>
+                  <VirtualSubmoduleItem ID="17" SubmoduleIdentNumber="0x0137" >
+                     <IOData>
+                        <Output Consistency="All items consistency">
+                           <DataItem DataType="OctetString" TextId="Module_Item_O_IO" Length="24" UseAsBits="true"/>
+                        </Output>
+                     </IOData>
+                     <ModuleInfo>
+                        <Name TextId="Module_ELITE_O_IO"/>
+                        <InfoText TextId="Module_Info_O_IO"/>
+                     </ModuleInfo>
+                  </VirtualSubmoduleItem>
+               </VirtualSubmoduleList>
+            </ModuleItem>
+
+            <ModuleItem ID="ID_Mod_18" ModuleIdentNumber="0x00000038" >
+               <ModuleInfo>
+                  <Name TextId="Module_ELITE_O_REG1"/>
+                  <InfoText TextId="Module_Info_O_REG1"/>
+                  <HardwareRelease Value="1.0"/>
+                  <SoftwareRelease Value="1.0"/>
+               </ModuleInfo>
+               <VirtualSubmoduleList>
+                  <VirtualSubmoduleItem ID="18" SubmoduleIdentNumber="0x0138" >
+                     <IOData>
+                        <Output Consistency="All items consistency">
+                           <DataItem DataType="OctetString" TextId="Module_Item_O_REG1" Length="100" UseAsBits="true"/>
+                        </Output>
+                     </IOData>
+                     <ModuleInfo>
+                        <Name TextId="Module_ELITE_O_REG1"/>
+                        <InfoText TextId="Module_Info_O_REG1"/>
+                     </ModuleInfo>
+                  </VirtualSubmoduleItem>
+               </VirtualSubmoduleList>
+            </ModuleItem>
+
+            <ModuleItem ID="ID_Mod_19" ModuleIdentNumber="0x00000039">
+               <ModuleInfo>
+                  <Name TextId="Module_ELITE_O_REG2"/>
+                  <InfoText TextId="Module_Info_O_REG2"/>
+                  <HardwareRelease Value="1.0"/>
+                  <SoftwareRelease Value="1.0"/>
+               </ModuleInfo>
+               <VirtualSubmoduleList>
+                  <VirtualSubmoduleItem ID="19" SubmoduleIdentNumber="0x0139">
+                     <IOData>
+                        <Output Consistency="All items consistency">
+                           <DataItem DataType="OctetString" TextId="Module_Item_O_REG2" Length="100" UseAsBits="true"/>
+                        </Output>
+                     </IOData>
+                     <ModuleInfo>
+                        <Name TextId="Module_ELITE_O_REG2"/>
+                        <InfoText TextId="Module_Info_O_REG2"/>
+                     </ModuleInfo>
+                  </VirtualSubmoduleItem>
+               </VirtualSubmoduleList>
+            </ModuleItem>
+            
+         </ModuleList>
+         <LogBookEntryList>
+            <LogBookEntryItem Status="2130510">
+               <!--Custom log book entry for sample application-->
+               <!--Error code 0x20  Error decode 0x82  Error code 1 0x4E-->
+               <ErrorCode2Value>
+                  <Name TextId="IDT_CUSTOM_LOGBOOK_1"/>
+               </ErrorCode2Value>
+            </LogBookEntryItem>
+         </LogBookEntryList>
+         <GraphicsList>
+            <GraphicItem ID="Elite_CS_Slave_Image" GraphicFile="ELITE-ProfinetSlave" />
+         </GraphicsList>
+         <ExternalTextList>
+            <PrimaryLanguage>
+               <!--Device Info-->
+               <Text TextId="DEVICE_INFO" Value="https://www.elibot.cn/"/>
+               <Text TextId="MOUDLE_NAME" Value="Elite Robot CS Device"/>
+               <Text TextId="MOUDLE_INFO" Value="Elite Robot CS Device https://www.elibot.cn/"/>
+               <Text TextId="IDT_CUSTOM_LOGBOOK_1" Value="Custom Logbook entry"/>
+
+               <Text TextId="IDT_NAME" Value="X1"/>
+               <Text TextId="IDT_NAME_PS1" Value="X1 P1"/>
+
+               <Text TextId="Module_ELITE_I_State" Value="R2P_State"/>
+               <Text TextId="Module_ELITE_I_IO" Value="R2P_IO"/>
+               <Text TextId="Module_ELITE_I_Joints" Value="R2P_Joints"/>
+               <Text TextId="Module_ELITE_I_TCP" Value="R2P_TCP"/>
+               <Text TextId="Module_ELITE_I_BIT_REG" Value="R2P_BIT_REG"/>
+               <Text TextId="Module_ELITE_I_INT_REG" Value="R2P_INT_REG"/>
+               <Text TextId="Module_ELITE_I_FLOAT_REG" Value="R2P_FLOAT_REG"/>
+               <Text TextId="Module_ELITE_O_IO" Value="P2R_IO"/>
+               <Text TextId="Module_ELITE_O_REG1" Value="P2R_REG1"/>
+               <Text TextId="Module_ELITE_O_REG2" Value="P2R_REG2"/>
+
+               <Text TextId="Module_Info_I_State" Value="Robot and safety mode state"/>
+               <Text TextId="Module_Info_I_IO" Value="Robot electrical interface state"/>
+               <Text TextId="Module_Info_I_Joints" Value="Robot joints state"/>
+               <Text TextId="Module_Info_I_TCP" Value="Tool Center Point state"/>
+               <Text TextId="Module_Info_I_BIT_REG" Value="Read General Purpose Bit Registers"/>
+               <Text TextId="Module_Info_I_INT_REG" Value="Read General Purpose Int Registers"/>
+               <Text TextId="Module_Info_I_FLOAT_REG" Value="Read General Purpose Float Registers"/>
+               <Text TextId="Module_Info_O_IO" Value="Set electrical outputs"/>
+               <Text TextId="Module_Info_O_REG1" Value="Write General Purpose Registers 1"/>
+               <Text TextId="Module_Info_O_REG2" Value="Write General Purpose Registers 2"/>
+
+               <Text TextId="Module_Item_I_State" Value="R2P Robot State"/>
+               <Text TextId="Module_Item_I_IO" Value="R2P Robot IO"/>
+               <Text TextId="Module_Item_I_Joints" Value="R2P Robot Joints"/>
+               <Text TextId="Module_Item_I_TCP" Value="R2P Robot TCP"/>
+               <Text TextId="Module_Item_I_BIT_REG" Value="R2P Robot Bit Register"/>
+               <Text TextId="Module_Item_I_INT_REG" Value="R2P Robot Int Register"/>
+               <Text TextId="Module_Item_I_FLOAT_REG" Value="R2P Robot Float Register"/>
+               <Text TextId="Module_Item_O_IO" Value="P2R Robot IO"/>
+               <Text TextId="Module_Item_O_REG1" Value="P2R Robot REG1"/>
+               <Text TextId="Module_Item_O_REG2" Value="P2R Robot REG2"/>
+            </PrimaryLanguage>
+         </ExternalTextList>
+      </ApplicationProcess>
+   </ProfileBody>
+</ISO15745Profile>

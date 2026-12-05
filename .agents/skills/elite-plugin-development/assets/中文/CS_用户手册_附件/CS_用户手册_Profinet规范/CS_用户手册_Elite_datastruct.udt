@@ -1,0 +1,256 @@
+﻿TYPE "Elite_R2P_IO"
+VERSION : 0.1
+   STRUCT
+      "Standard digital inputs" : Array[0..15] of Bool;
+      "Standard digital outputs" : Array[0..15] of Bool;
+      "Configurable digital inputs" : Byte;
+      "Configurable digital outputs" : Byte;
+      "Standard input analog type 0" : Bool;
+      "Standard input analog type 1" : Bool;
+      "Standard output analog type 0" : Bool;
+      "Standard output analog type 1" : Bool;
+      Reserved_0 : Bool;
+      Reserved_1 : Bool;
+      Reserved_2 : Bool;
+      Reserved_3 : Bool;
+      Reserved_4 : Byte;
+      "Standard input analog value 0" : Real;
+      "Standard input analog value 1" : Real;
+      "Standard output analog value 0" : Real;
+      "Standard output analog value 1" : Real;
+      "I/O current [A]" : Real;
+      Reserved_5 : DInt;
+      Reserved_6 : DInt;
+      Reserved_7 : DInt;
+      Reserved_8 : DInt;
+      "Tool mode" : Byte;
+      "Tool digital mode bit 0" : Bool;
+      "Tool digital mode bit 1" : Bool;
+      "Tool digital enable 0" : Bool;
+      "Tool digital enable 1" : Bool;
+      "Tool digital enable 2" : Bool;
+      "Tool digital enable 3" : Bool;
+      Reserved_9 : Bool;
+      Reserved_10 : Bool;
+      "Tool digital output mode 0 bit 0" : Bool;
+      "Tool digital output mode 0 bit 1" : Bool;
+      "Tool digital output mode 1 bit 0" : Bool;
+      "Tool digital output mode 1 bit 1" : Bool;
+      "Tool digital output mode 2 bit 0" : Bool;
+      "Tool digital output mode 2 bit 1" : Bool;
+      "Tool digital output mode 3 bit 0" : Bool;
+      "Tool digital output mode 3 bit 1" : Bool;
+      "Tool digital is output 0" : Bool;
+      "Tool digital is output 1" : Bool;
+      "Tool digital is output 2" : Bool;
+      "Tool digital is output 3" : Bool;
+      "Tool digital value 0" : Bool;
+      "Tool digital value 1" : Bool;
+      "Tool digital value 2" : Bool;
+      "Tool digital value 3" : Bool;
+      Reserved_11 : DInt;
+      "Tool analog output" : Real;
+      "Tool analog input" : Real;
+      "Tool voltage" : Real;
+      "Tool current" : Real;
+   END_STRUCT;
+
+END_TYPE
+
+TYPE "Elite_P2R_REG1"
+VERSION : 0.1
+   STRUCT
+      "Bit register 0 to 31" : Array[0..31] of Bool;
+      "Integer register 0 to 11" : Array[0..11] of DInt;
+      "Float register 0 to 11" : Array[0..11] of Real;
+   END_STRUCT;
+
+END_TYPE
+
+TYPE "Elite_P2R_REG2"
+VERSION : 0.1
+   STRUCT
+      "Bit register 32 to 63" : Array[0..31] of Bool;
+      "Integer register 12 to 23" : Array[0..11] of DInt;
+      "Float register 12 to 23" : Array[0..11] of Real;
+   END_STRUCT;
+
+END_TYPE
+
+TYPE "Elite_R2P_BIT_REG"
+VERSION : 0.1
+   STRUCT
+      "Bit register 0 to 31" : Array[0..31] of Bool;
+      "Bit register 32 to 63" : Array[0..31] of Bool;
+   END_STRUCT;
+
+END_TYPE
+
+TYPE "Elite_R2P_FLOAT_REG"
+VERSION : 0.1
+   STRUCT
+      "Float register 0 to 23" : Array[0..23] of Real;
+   END_STRUCT;
+
+END_TYPE
+
+TYPE "Elite_R2P_INT_REG"
+VERSION : 0.1
+   STRUCT
+      "Integer register 0 to 23" : Array[0..23] of DInt;
+   END_STRUCT;
+
+END_TYPE
+
+TYPE "Elite_P2R_IO"
+VERSION : 0.1
+   STRUCT
+      "Standard digital outputs enable" : Array[0..15] of Bool;
+      "Standard digital outputs" : Array[0..15] of Bool;
+      "Configurable digital outputs enable" : Byte;
+      "Configurable digital outputs" : Byte;
+      "Speed fraction enable" : Bool;
+      "Tool digital IO configure enable" : Bool;
+      "Tool digital IO mode bit 0" : Bool;
+      "Tool digital IO mode bit 1" : Bool;
+      "Tool digital IO enable 0" : Bool;
+      "Tool digital IO enable 1" : Bool;
+      "Tool digital IO enable 2" : Bool;
+      "Tool digital IO enable 3" : Bool;
+      "Tool digital IO output type 0 bit 0" : Bool;
+      "Tool digital IO output type 0 bit 1" : Bool;
+      "Tool digital IO output type 1 bit 0" : Bool;
+      "Tool digital IO output type 1 bit 1" : Bool;
+      "Tool digital IO output type 2 bit 0" : Bool;
+      "Tool digital IO output type 2 bit 1" : Bool;
+      "Tool digital IO output type 3 bit 0" : Bool;
+      "Tool digital IO output type 3 bit 1" : Bool;
+      "Tool digital IO is output 0" : Bool;
+      "Tool digital IO is output 1" : Bool;
+      "Tool digital IO is output 2" : Bool;
+      "Tool digital IO is output 3" : Bool;
+      "Tool digital IO value 0" : Bool;
+      "Tool digital IO value 1" : Bool;
+      "Tool digital IO value 2" : Bool;
+      "Tool digital IO value 3" : Bool;
+      "Standard analog outputs enable 0" : Bool;
+      "Standard analog outputs enable 1" : Bool;
+      "Standard analog outputs type 0" : Bool;
+      "Standard analog outputs type 1" : Bool;
+      "Resversed 0" : Bool;
+      "Resversed 1" : Bool;
+      "Resversed 2" : Bool;
+      "Resversed 3" : Bool;
+      "Resversed 10" : Word;
+      "Speed fraction" : Real;
+      "Standard analog value 0" : Real;
+      "Standard analog value 1" : Real;
+   END_STRUCT;
+
+END_TYPE
+
+TYPE "Elite_R2P_Joints"
+VERSION : 0.1
+   STRUCT
+      "Joint position 0" : Real;
+      "Joint position 1" : Real;
+      "Joint position 2" : Real;
+      "Joint position 3" : Real;
+      "Joint position 4" : Real;
+      "Joint position 5" : Real;
+      "Joint velocity 0" : Real;
+      "Joint velocity 1" : Real;
+      "Joint velocity 2" : Real;
+      "Joint velocity 3" : Real;
+      "Joint velocity 4" : Real;
+      "Joint velocity 5" : Real;
+      "Joint current 0" : Real;
+      "Joint current 1" : Real;
+      "Joint current 2" : Real;
+      "Joint current 3" : Real;
+      "Joint current 4" : Real;
+      "Joint current 5" : Real;
+      "Joint temperature 0" : Real;
+      "Joint temperature 1" : Real;
+      "Joint temperature 2" : Real;
+      "Joint temperature 3" : Real;
+      "Joint temperature 4" : Real;
+      "Joint temperature 5" : Real;
+      "Joint mode 0" : Byte;
+      "Joint mode 1" : Byte;
+      "Joint mode 2" : Byte;
+      "Joint mode 3" : Byte;
+      "Joint mode 4" : Byte;
+      "Joint mode 5" : Byte;
+      "Resvered 0" : Byte;
+      "Resvered 1" : Byte;
+   END_STRUCT;
+
+END_TYPE
+
+TYPE "Elite_R2P_State"
+VERSION : 0.1
+   STRUCT
+      "Controller major version" : DWord;
+      "Controller minor version" : DWord;
+      "Robot life time day" : Byte;
+      "Robot life time hour" : Byte;
+      "Robot life time min" : Byte;
+      "Robot life time sec" : Byte;
+      "Robot life time ms" : Word;
+      "Robot control method" : Byte;
+      "Robot operation mode" : Byte;
+      "Robot current" : Real;
+      "Robot speed fraction" : Real;
+      "Robot mode" : Byte;
+      "Robot masterboard safety mode" : Byte;
+      "Robot masterboard aggregated safety mode" : Byte;
+      "Robot is power on" : Bool;
+      "Program is running" : Bool;
+      "Freedriver is press" : Bool;
+      Reserved_1 : Bool;
+      Reserved_2 : Bool;
+      Reserved_3 : Bool;
+      Reserved_4 : Bool;
+      Reserved_5 : Bool;
+      "Is normal mode" : Bool;
+      "Is redece mode" : Bool;
+      "Is protect stop" : Bool;
+      "Is system emergency stop" : Bool;
+      "Is robot emergency stop" : Bool;
+      "Is emergency stop" : Bool;
+      Reserved_6 : Bool;
+      Reserved_7 : Bool;
+      Reserved_8 : Byte;
+      Reserved_9 : Byte;
+      Reserved_10 : Byte;
+   END_STRUCT;
+
+END_TYPE
+
+TYPE "Elite_R2P_TCP"
+VERSION : 0.1
+   STRUCT
+      "TCP position X" : Real;
+      "TCP position Y" : Real;
+      "TCP position Z" : Real;
+      "TCP rotatio X" : Real;
+      "TCP rotatio Y" : Real;
+      "TCP rotatio Z" : Real;
+      "TCP velocity PX" : Real;
+      "TCP velocity PY" : Real;
+      "TCP velocity PZ" : Real;
+      "TCP velocity RX" : Real;
+      "TCP velocity RY" : Real;
+      "TCP velocity RZ" : Real;
+      "Resvered 0" : Real;
+      "Resvered 1" : Real;
+      "Resvered 2" : Real;
+      "Resvered 3" : Real;
+      "Resvered 4" : Real;
+      "Resvered 5" : Real;
+      "Resvered 6" : Real;
+   END_STRUCT;
+
+END_TYPE
+

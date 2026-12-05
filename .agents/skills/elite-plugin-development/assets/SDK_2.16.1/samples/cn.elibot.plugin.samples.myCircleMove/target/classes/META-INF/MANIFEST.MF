@@ -1,0 +1,52 @@
+Manifest-Version: 1.0
+Bnd-LastModified: 1795746084473
+Build-Jdk: 1.8.0_212
+Build-Time: 2026-11-27T02:21:10Z
+Built-By: elite
+Bundle-Activator: cn.elibot.plugin.samples.circle.Activator
+Bundle-ApiVersion: 1.2.16.0
+Bundle-Category: elibot.plug-in
+Bundle-ContactAddress: Building 18, Lane 36, Xuelin Road, Pudong Distric
+ t, Shanghai
+Bundle-Copyright: Copyright (C) 2026 ELITE ROBOTS. All Rights Reserved.
+Bundle-Description: Describe About Circle Move Node
+Bundle-Developer: SHP
+Bundle-IconURL: /images/icons/circle.png
+Bundle-LicenseType: Sample license
+Bundle-ManifestVersion: 2
+Bundle-Name: ELITECO: Sample Plugin Circle Move
+Bundle-SymbolicName: cn.elibot.plugin.samples.myCircleMove
+Bundle-Vendor: ELITE ROBOTS
+Bundle-Version: 1.2.16.0
+Created-By: Apache Maven Bundle Plugin
+Export-Package: cn.elibot.plugin.samples.circle;version="1.2.16";uses:="
+ cn.elibot.robot.plugin.contribution.task,cn.elibot.robot.plugin.domain.
+ script,cn.elibot.robot.plugin.domain.task,cn.elibot.robot.plugin.domain
+ .task.listener,cn.elibot.robot.plugin.domain.variable,javax.swing,org.o
+ sgi.framework",cn.elibot.plugin.samples.circle.resource;version="1.2.16
+ ";uses:="cn.elibot.robot.commons.lang.resource,javax.swing"
+Import-Package: cn.elibot.robot.commons.lang;version="[1.2,2)",cn.elibot
+ .robot.commons.lang.resource;version="[1.2,2)",cn.elibot.robot.commons.
+ lang.swing;version="[1.2,2)",cn.elibot.robot.plugin.contribution.config
+ uration;version="[1.2,2)",cn.elibot.robot.plugin.contribution.task;vers
+ ion="[1.2,2)",cn.elibot.robot.plugin.domain.frame;version="[1.2,2)",cn.
+ elibot.robot.plugin.domain.robot;version="[1.2,2)",cn.elibot.robot.plug
+ in.domain.robot.setposition;version="[1.2,2)",cn.elibot.robot.plugin.do
+ main.script;version="[1.2,2)",cn.elibot.robot.plugin.domain.task;versio
+ n="[1.2,2)",cn.elibot.robot.plugin.domain.task.listener;version="[1.2,2
+ )",cn.elibot.robot.plugin.domain.task.nodes;version="[1.2,2)",cn.elibot
+ .robot.plugin.domain.task.nodes.builtin;version="[1.2,2)",cn.elibot.rob
+ ot.plugin.domain.task.nodes.builtin.move;version="[1.2,2)",cn.elibot.ro
+ bot.plugin.domain.task.nodes.builtin.move.builders;version="[1.2,2)",cn
+ .elibot.robot.plugin.domain.task.nodes.builtin.move.parameter;version="
+ [1.2,2)",cn.elibot.robot.plugin.domain.task.nodes.builtin.waypoint;vers
+ ion="[1.2,2)",cn.elibot.robot.plugin.domain.task.structure;version="[1.
+ 2,2)",cn.elibot.robot.plugin.domain.task.undoredo;version="[1.2,2)",cn.
+ elibot.robot.plugin.domain.value;version="[1.2,2)",cn.elibot.robot.plug
+ in.domain.value.expression;version="[1.2,2)",cn.elibot.robot.plugin.dom
+ ain.variable;version="[1.2,2)",cn.elibot.robot.plugin.ui;version="[1.2,
+ 2)",cn.elibot.robot.plugin.ui.model;version="[1.2,2)",cn.elibot.plugin.
+ samples.circle.resource;version="[1.2,2)",javax.swing,org.osgi.framewor
+ k;version="[1.8,2)"
+Require-Capability: osgi.ee;filter:="(&(osgi.ee=JavaSE)(version=1.8))"
+Tool: Bnd-4.2.0.201903051501
